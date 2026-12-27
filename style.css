@@ -1,53 +1,84 @@
-<style>
-    body {
-      margin: 0;
-      background: #f7f6f2;
-      color: #252525;
-      font-family: sans-serif;
-    }
 
-    header {
-      padding: 30px 8%;
-      border-bottom: 1px solid #ddd;
-    }
+/* すべての要素のサイズ計算を統一 */
+* {
+  box-sizing: border-box;
+}
 
-    h1 {
-      font-size: 28px;
-      letter-spacing: 3px;
-    }
+body {
+  margin: 0;
+  background: #f7f6f2;
+  color: #252525;
+  font-family: sans-serif;
+}
 
-    nav a {
-      color: #555;
-      text-decoration: none;
-      margin-right: 20px;
-    }
+/* ヘッダー */
+header {
+  padding: 20px 3%;
+  border-bottom: 1px solid #ddd;
+}
 
-    main {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
+h1 {
+  font-size: 20px;
+  letter-spacing: 3px;
+}
 
-    .hero {
-      background: #dedbd2;
-      padding: 80px 30px;
-      text-align: center;
-    }
+nav a {
+  color: #555;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 12px;
+}
 
-    .hero img {
-      width: 100%;
-      height: 450px;
-      object-fit: cover;
-      display: block;
-    }
+/* メインコンテンツ */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
 
-    .hero h2 {
-      font-size: 32px;
-    }
+/* メインビジュアル */
+.hero {
+  background: #dedbd2;
+  padding: 30px;
+  text-align: center;
+}
 
-    footer {
-      text-align: center;
-      padding: 40px;
-      color: #888;
-    }
-  </style>
+.hero img {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.hero h2 {
+  font-size: 24px;
+  margin-top: 24px;
+}
+
+.hero p {
+  font-size: 12px;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+  .hero {
+    padding: 15px;
+  }
+
+  nav a {
+    margin-right: 10px;
+    font-size: 10px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+}
