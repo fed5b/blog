@@ -43,15 +43,16 @@ main {
   text-align: center;
   width: 100%;
   margin: 0 auto;
-  overflow: visivle;
+  overflow: visible;
 }
 
 .hero img {
   display: block;
   width: 100%;
+  max-width: 900px;
   height: auto;
-  margin: 0 auto;
   object-fit: contain;
+  margin: 0 auto;
 }
 
 .hero h2 {
